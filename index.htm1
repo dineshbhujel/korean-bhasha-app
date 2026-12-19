@@ -1,0 +1,75 @@
+
+<!DOCTYPE html>
+<html lang="ne">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Korean Bhasa</title>
+<style>
+body {
+  font-family: Arial, sans-serif;
+  background: #f1f5ff;
+  text-align: center;
+  padding: 20px;
+}
+header {
+  background: #2455a4;
+  color: white;
+  padding: 20px;
+  border-radius: 15px;
+}
+.card {
+  background: white;
+  margin: 15px 0;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 2px 8px #ddd;
+}
+button {
+  background: #2455a4;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 10px;
+  font-size: 16px;
+}
+h2 { color: #2455a4; }
+</style>
+</head>
+<body>
+
+<header>
+<h1>🇰🇷 Korean Bhasa</h1>
+<p>कोरियन भाषा सिकौँ सजिलै</p>
+</header>
+
+<div class="card">
+<h2>कोरियन स्वर अक्षर</h2>
+<h1>ㅏ ㅑ ㅓ ㅕ ㅗ ㅛ ㅜ ㅠ ㅡ ㅣ</h1>
+<p>आ, या, अ, यअ, ओ, यो, उ, यु, उ, इ</p>
+</div>
+
+<div class="card">
+<h2>कोरियन व्यञ्जन अक्षर</h2>
+<h1>ㄱ ㄴ ㄷ ㄹ ㅁ ㅂ ㅅ ㅇ ㅈ ㅊ</h1>
+<p>क/ग, न, त/द, र/ल, म, प/ब, स, ङ/मौन, च/ज, छ</p>
+</div>
+
+<div class="card">
+<h2>आजको शब्द</h2>
+<h1>안녕하세요</h1>
+<p>उच्चारण: अन्न्योङ हसेयो</p>
+<p>अर्थ: नमस्कार</p>
+<button onclick="speak()">आवाज सुन्नुहोस् 🔊</button>
+</div>
+
+<script>
+function speak() {
+  let msg = new SpeechSynthesisUtterance("안녕하세요");
+  msg.lang = "ko-KR";
+  speechSynthesis.speak(msg);
+}
+</script>
+
+</body>
+</html>
