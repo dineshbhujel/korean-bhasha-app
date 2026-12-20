@@ -1,71 +1,73 @@
-
 <!DOCTYPE html>
 <html lang="ne">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Korean Bhasa</title>
+<meta name="theme-color" content="#2455a4">
+<title>Sajilo Korean</title>
 <style>
-body {
-  font-family: Arial, sans-serif;
-  background: #f1f5ff;
-  text-align: center;
-  padding: 20px;
-}
-header {
-  background: #2455a4;
-  color: white;
-  padding: 20px;
-  border-radius: 15px;
-}
-.card {
-  background: white;
-  margin: 15px 0;
-  padding: 20px;
-  border-radius: 15px;
-  box-shadow: 0 2px 8px #ddd;
-}
-button {
-  background: #2455a4;
-  color: white;
-  border: none;
-  padding: 12px 20px;
-  border-radius: 10px;
-  font-size: 16px;
-}
-h2 { color: #2455a4; }
+  body { font-family: Arial, sans-serif; background:#f1f5ff; text-align:center; padding:20px; margin:0; }
+  header { background:#2455a4; color:white; padding:20px; border-radius:15px; }
+  .card { background:white; margin:15px 0; padding:20px; border-radius:15px; box-shadow:0 2px 8px #ddd; }
+  button { background:#2455a4; color:white; border:none; padding:12px 20px; border-radius:10px; font-size:16px; }
+  h2 { color:#2455a4; }
+  .korean { font-size:34px; font-weight:bold; }
 </style>
 </head>
 <body>
 
 <header>
-<h1>🇰🇷 Korean Bhasa</h1>
-<p>कोरियन भाषा सिकौँ सजिलै</p>
+  <h1>🇰🇷 Sajilo Korean</h1>
+  <p>कोरियन भाषा सिकौँ सजिलै</p>
 </header>
 
 <div class="card">
-<h2>कोरियन स्वर अक्षर</h2>
-<h1>ㅏ ㅑ ㅓ ㅕ ㅗ ㅛ ㅜ ㅠ ㅡ ㅣ</h1>
-<p>आ, या, अ, यअ, ओ, यो, उ, यु, उ, इ</p>
+  <h2>पाठ १: नमस्कार</h2>
+  <p class="korean">안녕하세요</p>
+  <p>उच्चारण: अन्न्योङ हसेयो</p>
+  <p>अर्थ: नमस्कार</p>
+  <button onclick="speak('안녕하세요')">आवाज सुन्नुहोस् 🔊</button>
 </div>
 
 <div class="card">
-<h2>कोरियन व्यञ्जन अक्षर</h2>
-<h1>ㄱ ㄴ ㄷ ㄹ ㅁ ㅂ ㅅ ㅇ ㅈ ㅊ</h1>
-<p>क/ग, न, त/द, र/ल, म, प/ब, स, ङ/मौन, च/ज, छ</p>
+  <p class="korean">감사합니다</p>
+  <p>उच्चारण: गाम्साहाम्निदा</p>
+  <p>अर्थ: धन्यवाद</p>
+  <button onclick="speak('감사합니다')">आवाज सुन्नुहोस् 🔊</button>
 </div>
 
 <div class="card">
-<h2>आजको शब्द</h2>
-<h1>안녕하세요</h1>
-<p>उच्चारण: अन्न्योङ हसेयो</p>
-<p>अर्थ: नमस्कार</p>
-<button onclick="speak()">आवाज सुन्नुहोस् 🔊</button>
+  <p class="korean">죄송합니다</p>
+  <p>उच्चारण: ज्वेसोङहाम्निदा</p>
+  <p>अर्थ: माफ गर्नुहोस्</p>
+  <button onclick="speak('죄송합니다')">आवाज सुन्नुहोस् 🔊</button>
+</div>
+
+<div class="card">
+  <h2>पाठ २: दिनदिनै चाहिने शब्द</h2>
+  <p class="korean">물</p>
+  <p>उच्चारण: मुल</p>
+  <p>अर्थ: पानी</p>
+  <button onclick="speak('물')">आवाज सुन्नुहोस् 🔊</button>
+</div>
+
+<div class="card">
+  <p class="korean">밥</p>
+  <p>उच्चारण: बाप</p>
+  <p>अर्थ: भात / खाना</p>
+  <button onclick="speak('밥')">आवाज सुन्नुहोस् 🔊</button>
+</div>
+
+<div class="card">
+  <p class="korean">얼마예요?</p>
+  <p>उच्चारण: अल्मायेयो?</p>
+  <p>अर्थ: कति हो? (मूल्य सोध्दा)</p>
+  <button onclick="speak('얼마예요?')">आवाज सुन्नुहोस् 🔊</button>
 </div>
 
 <script>
-function speak() {
-  let msg = new SpeechSynthesisUtterance("안녕하세요");
+function speak(text) {
+  let msg = new SpeechSynthesisUtterance(text);
   msg.lang = "ko-KR";
   speechSynthesis.speak(msg);
 }
@@ -73,3 +75,4 @@ function speak() {
 
 </body>
 </html>
+
